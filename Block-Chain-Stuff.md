@@ -28,4 +28,4 @@
 * Nash equilibria
 * Schelling
 
-https://medium.freecodecamp.org/the-authoritative-guide-to-blockchain-development-855ab65b58bc
+:snake: https://medium.freecodecamp.org/the-authoritative-guide-to-blockchain-development-855ab65b58bc
