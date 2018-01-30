@@ -5,7 +5,7 @@
 * Hash maps
 * Graphs (Directed Acyclic graph)
 ## Cryptography
-* Public private key encryption
+* [[Public private key encryption|Public_Private_Key_Encryption]
 * RSA 
 * ECSD
 * Cryptopgraphic hash
